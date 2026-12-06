@@ -21,7 +21,16 @@ R-1234yf Thermodynamic State Table
 | **1** | Compressor Inlet | 3.73 | 5.0°C (Sat. vapor) | 366.52 | 1.5987 | 0.0482 |
 | **2s** | Isentropic Comp. Exit | 13.02 | Superheated vapor | 388.59 | 1.5987 | — |
 | **2** | Actual Comp. Exit | 13.02 | Superheated vapor | 395.94 | — | — |
-| **3** | Condenser Exit | 13.02 | 50.0°C (Sat. liquid) | 388.59 | — | — |
-| **4** | Evaporator Inlet | 3.73 | 5.0°C (Two-phase, x = 0.396) | 388.59 | — | — |
+| **3** | Condenser Exit | 13.02 | 50.0°C (Sat. liquid) | 269.85 | — | — |
+| **4** | Evaporator Inlet | 3.73 | 5.0°C (Two-phase, x = 0.396) | 269.85 | — | — |
 
 ![Calculation of State Table]({{ "/assets/images/State Table Calculation Portfolio.png" | relative_url }}){: .inline-image-l}
+
+R-1234yf Performance Calculations
+
+* **Specific Cooling Capacity (qₑ):** qₑ = h₁ − h₄ = 366.52 - 269.85 = **96.67 kJ/kg**
+* **Mass Flow Rate (ṁ):** ṁ = Q̇ₑ / qₑ = 6.5 / 96.67 = **0.0672 kg/s**
+* **Compressor Power (Ẇc):** Ẇc = ṁ(h₂ − h₁) = 0.0672(388.59 - 366.52) = **1.98 kW**
+* **Cooling COP:** COP = Q̇ₑ / Ẇc = 6.5 / 1.98 = **3.29**
+* **Condenser Heat Rejection (Q̇c):** Q̇c = Q̇ₑ + Ẇc = 6.5 + 1.98 = **8.48 kW**
+* **Compressor Inlet Volume Flow (V̇₁):** V̇₁ = ṁ · v₁ · 3600 = 0.0672 · 0.0482 · 3600 = **11.67 m³/h**
