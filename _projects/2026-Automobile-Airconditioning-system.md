@@ -23,3 +23,5 @@ R-1234yf Thermodynamic State Table
 | **2** | Actual Comp. Exit | 13.02 | Superheated vapor | 395.94 | — | — |
 | **3** | Condenser Exit | 13.02 | 50.0°C (Sat. liquid) | 388.59 | — | — |
 | **4** | Evaporator Inlet | 3.73 | 5.0°C (Two-phase, x = 0.396) | 388.59 | — | — |
+
+![Calculation of State Table]({{ "/assets/images/State Table Calculation Portfolio.png" | relative_url }}){: .inline-image-l}
