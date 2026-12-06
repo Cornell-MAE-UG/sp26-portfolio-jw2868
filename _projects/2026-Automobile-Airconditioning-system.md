@@ -37,3 +37,19 @@ R-1234yf Performance Calculations
 
 ![Calculation of State Table]({{ "/assets/images/R-1234yf calculations.png" | relative_url }})
 
+R-134a vs. R-1234yf Performance Comparison
+
+| Quantity | Units | R-134a (Baseline) | R-1234yf | % Change |
+| :--- | :---: | :---: | :---: | :---: |
+| Evaporator pressure (abs.) | bar | 3.626 | 3.73 | +2.9% |
+| Condenser pressure (abs.) | bar | 13.189 | 13.02 | -1.3% |
+| Refrigeration effect (qₑ) | kJ/kg | 129.20 | 96.67 | -25.2% |
+| Refrigerant mass flow rate (ṁ) | kg/s | 0.05031 | 0.0672 | +33.6% |
+| Compressor discharge enthalpy (h₂) | kJ/kg | 286.22 | 395.94 | —* |
+| Compressor power (Ẇc) | kW | 1.79 | 1.98 | +10.5% |
+| Cooling COP | — | 3.63 | 3.29 | -9.5% |
+| Condenser heat rejection (Q̇c) | kW | 8.29 | 8.48 | +2.3% |
+| Compressor inlet volume flow (V̇₁) | m³/h | 10.19 | 11.67 | +14.5% |
+| Compressor pressure ratio (P₂/P₁) | — | 3.64 | 3.49 | -4.1% |
+
+![Calculation of State Table]({{ "/assets/images/Portfolio R-1234yf comparison.png" | relative_url }})
