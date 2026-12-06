@@ -13,3 +13,13 @@ Using the R-1234yf saturation tables at the evaporator and condenser temperature
 * **Evaporator Pressure (P₁):** 3.73 bar (abs.) 
 * **Condenser Pressure (P₂):** 13.02 bar (abs.) 
 * **Absolute Pressure Ratio (P₂ / P₁):** 13.02 bar / 3.73 bar = **3.49**
+
+R-1234yf Thermodynamic State Table
+
+| State | Location | P (bar) | T (°C) / Phase | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+| :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| **1** | Compressor Inlet | 3.73 | 5.0°C (Sat. vapor) | 366.52 | 1.5987 | 0.0482 |
+| **2s** | Isentropic Comp. Exit | 13.02 | Superheated vapor | 388.59 | 1.5987 | — |
+| **2** | Actual Comp. Exit | 13.02 | Superheated vapor | 395.94 | — | — |
+| **3** | Condenser Exit | 13.02 | 50.0°C (Sat. liquid) | 388.59 | — | — |
+| **4** | Evaporator Inlet | 3.73 | 5.0°C (Two-phase, x = 0.396) | 388.59 | — | — |
