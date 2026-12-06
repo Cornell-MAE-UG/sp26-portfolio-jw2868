@@ -24,7 +24,7 @@ R-1234yf Thermodynamic State Table
 | **3** | Condenser Exit | 13.02 | 50.0°C (Sat. liquid) | 269.85 | — | — |
 | **4** | Evaporator Inlet | 3.73 | 5.0°C (Two-phase, x = 0.396) | 269.85 | — | — |
 
-![Calculation of State Table]({{ "/assets/images/State Table Calculation Portfolio.png" | relative_url }}){: .inline-image-l}
+![Calculation of State Table]({{ "/assets/images/State Table Calculation Portfolio.png" | relative_url }})
 
 R-1234yf Performance Calculations
 
@@ -34,3 +34,5 @@ R-1234yf Performance Calculations
 * **Cooling COP:** COP = Q̇ₑ / Ẇc = 6.5 / 1.98 = **3.29**
 * **Condenser Heat Rejection (Q̇c):** Q̇c = Q̇ₑ + Ẇc = 6.5 + 1.98 = **8.48 kW**
 * **Compressor Inlet Volume Flow (V̇₁):** V̇₁ = ṁ · v₁ · 3600 = 0.0672 · 0.0482 · 3600 = **11.67 m³/h**
+
+
