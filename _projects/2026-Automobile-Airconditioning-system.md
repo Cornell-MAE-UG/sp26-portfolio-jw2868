@@ -35,4 +35,5 @@ R-1234yf Performance Calculations
 * **Condenser Heat Rejection (Q̇c):** Q̇c = Q̇ₑ + Ẇc = 6.5 + 1.98 = **8.48 kW**
 * **Compressor Inlet Volume Flow (V̇₁):** V̇₁ = ṁ · v₁ · 3600 = 0.0672 · 0.0482 · 3600 = **11.67 m³/h**
 
+![Calculation of State Table]({{ "/assets/images/R-1234yf calculations.png" | relative_url }})
 
