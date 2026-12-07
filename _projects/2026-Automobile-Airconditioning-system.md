@@ -52,3 +52,7 @@ R-134a vs. R-1234yf Performance Comparison
 | Compressor pressure ratio (P₂/P₁) | — | 3.64 | 3.49 | -4.1% |
 
 ![Calculation of State Table]({{ "/assets/images/Portfolio R-1234yf comparison.png" | relative_url }})
+
+Engineering Discussion: System Conversion Requirements
+
+In order to make the switch from a baseline of R-134a to R-1234yf, there must be a sacrifice of coefficient of performance (COP) for cooling, which meant an increase in compressor power required. The refrigeration effect also decreases by 25.2% when switching to the R-1234yf, which is very significant. Along with that, the flow rate also increases by 14.5%. However, they operate relatively similar pressure wise in both the evaporator and condensor with only minor changes in percents.
